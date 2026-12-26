@@ -37,7 +37,7 @@ Add.addEventListener("click", async function()
 
     if(Data.name !== "" && Data.nbr !== "")
     {
-        List.insertAdjacentHTML('beforeend', `<tr> <th>${Data.name}</th> <th>${Data.nbr}</th> </tr>`);
+        List.insertAdjacentHTML('beforeend', `<tr> <th>${Data[0]}</th> <th>${Data[1]}</th> </tr>`);
         ListVec.push(Data);
 
         ListPicture.push(file);
@@ -56,7 +56,7 @@ Clear.addEventListener("click", async function ()
 //Optional
 Last.addEventListener("click", async function ()
 {
-    if(ListVec.rows.lenght !== 0)
+    if(ListVec.length > 1)
         ListVec.pop();
     
     ListPicture.pop();
