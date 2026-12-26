@@ -32,7 +32,7 @@ Add.addEventListener("click", async function()
         const extension = picture.name.split(".").pop();
  
     // const file = new File([picture], `${Data.name}.${extension}`, { type : picture.type});
-    const file = new File([await OptimizeImage(picture, 1200, 0.75)], `${Data.name}.${extension}`, { type : picture.type});
+    const file = new File([await OptimizeImage(picture, 1200, 0.75)], `${Data[0]}.${extension}`, { type : picture.type});
 
 
     if(Data.name !== "" && Data.nbr !== "")
@@ -80,7 +80,7 @@ Send.addEventListener('click', async function()
 
     await SendArrayImageToDrive(ListPicture);
 
-    console.log(List)
+    console.log(JSON.stringify(List))
     await sendToGoogleSheet(List)
 
     clearList(); 
