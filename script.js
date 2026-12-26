@@ -6,7 +6,7 @@ let Last = document.getElementById("Last");
 
 let Send = document.getElementById("Send");
     
-var ListVec = [];
+var ListVec = ["Name", "Number", "Price"];
 var ListPicture = [];
 
 let ImgGroupPath = "Images";
@@ -56,7 +56,9 @@ Clear.addEventListener("click", async function ()
 //Optional
 Last.addEventListener("click", async function ()
 {
-    ListVec.pop();
+    if(ListVec.rows.lenght !== 0)
+        ListVec.pop();
+    
     ListPicture.pop();
     await SaveList(ListPicture);
     
