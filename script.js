@@ -6,7 +6,7 @@ let Last = document.getElementById("Last");
 
 let Send = document.getElementById("Send");
     
-var ListVec = ["Name", "Number", "Price"];
+var ListVec = [["Name", "Number", "Price"]];
 var ListPicture = [];
 
 let ImgGroupPath = "Images";
@@ -19,10 +19,10 @@ Add.addEventListener("click", async function()
     event.preventDefault();
 
     const Data =
-    {
-        name :document.getElementById("Name").value,
-        nbr :document.getElementById("Number").value,
-    }
+    [
+        document.getElementById("Name").value,
+        document.getElementById("Number").value,
+    ]
         const picture  = document.getElementById("Picture").files[0];
         if(!picture)
         {
