@@ -75,11 +75,12 @@ Send.addEventListener('click', async function()
         contact :document.getElementById("UserContact").value,
     }
 
+    console.log(ListVec)
+    console log(ListPicture)
+    
     const folderId = await CreateFolderAndSend(UserData)
 
     await SendArrayImageToDrive(ListPicture);
-
-    console.log(List)
     
     await sendToGoogleSheet(List)
 
