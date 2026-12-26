@@ -23,6 +23,7 @@ Add.addEventListener("click", async function()
         document.getElementById("Name").value,
         document.getElementById("Number").value,
     ]
+    console.log(Data);
         const picture  = document.getElementById("Picture").files[0];
         if(!picture)
         {
