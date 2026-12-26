@@ -11,8 +11,8 @@ var ListPicture = [];
 
 let ImgGroupPath = "Images";
 
-const APPS_SCRIPT_URL = "URL SCRIPT EXE"
-const SHEET_SCRIPT_URL = " SHEET URL"
+const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbx79zGYaA61Z0xu-Gl-sqaogXj9vRDUK71GRVWQ8QHeh8zQgIwXOc3cZ4JtCvMdTOoE/exec"
+const SHEET_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbx79zGYaA61Z0xu-Gl-sqaogXj9vRDUK71GRVWQ8QHeh8zQgIwXOc3cZ4JtCvMdTOoE/exec"
 
 Add.addEventListener("click", async function()
 {
