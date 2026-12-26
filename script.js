@@ -221,11 +221,11 @@ async function SendArrayImageToDrive(imagesArray) {
         
         const payload = {
             action: 'image',
-            images: [{
+            images: {
                 fileName : file.name,
                 mimeType : file.type,
                 base64 : base64Data
-            }]
+            }
         }
 
         const response = await fetch(APPS_SCRIPT_URL,
