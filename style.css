@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+}
+
+body
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* height: 100vh; */
+    background: url(bg.jpg);
+    background-position: center;
+    background-size: cover;
+
+}
+
+
+section
+{
+
+    border: 1px solid #fa7828;
+    backdrop-filter: blur(20px);
+    padding: 3vh;
+    /* width: 70Dvh; */
+    border-radius: 2.5vh;
+    gap: 2px;
+}
+
+section h1
+{
+    font-size: 2rem;
+    text-align: center;
+    color: white;
+    margin-bottom: 1vh;
+}
+.input-box
+{
+    width: 100%;
+    position: relative;
+    margin-bottom: 2.5vh;
+}
+.input-box input
+{
+    width: 100%;
+    padding: 1vh;
+    border-radius: 2.5vh;
+    outline: none;
+    background-color: transparent;
+    border: 1px solid #0a64dc;
+    padding-right: 4.8vh;
+
+    color: white;
+}
+
+.input-box input::placeholder
+{
+    color: #0a64dc;
+}
+
+.login-btn
+{
+    width: 100%;
+    padding: 1.5vh;
+    border-radius: 2.5vh;
+    outline: none;
+    border: 0;
+    font-weight: bold;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: 0.5s;
+    color: rgb(15, 30, 80);
+}
+.login-btn:hover
+{
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.info
+{
+    max-width: 95dvh;
+
+    
+}
+.info-text
+{
+    margin: 5px auto;
+    color: white;
+    padding: 0;
+    width: 50dvh;
+    text-align: center;
+
+}
+
+.P-list
+{
+    width: 100%;
+    align-items: center;
+    text-align: center;
+}
+.P-list tr
+{
+    align-items: center;
+    text-align: center;
+}
+.P-list tr th
+{
+    color: white;
+}
