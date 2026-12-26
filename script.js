@@ -80,6 +80,7 @@ Send.addEventListener('click', async function()
 
     await SendArrayImageToDrive(ListPicture);
 
+    console.log(List)
     await sendToGoogleSheet(List)
 
     clearList(); 
