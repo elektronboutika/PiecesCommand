@@ -82,7 +82,7 @@ Send.addEventListener('click', async function()
 
     await SendArrayImageToDrive(ListPicture);
     
-    await sendToGoogleSheet(List)
+    await sendToGoogleSheet(ListVec)
 
     clearList(); 
 })
