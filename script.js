@@ -273,8 +273,8 @@ async function sendToGoogleSheet(Array) {
 async function CreateFolderAndSend(UserData) {
     const payload =
     {
-        action: 'create_folder',
-        Userame: UserData.name,
+        action: 'UserInformation',
+        UserName: UserData.name,
         Facebook: UserData.fb,
         Contact : UserData.contact
     }
