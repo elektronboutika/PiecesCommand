@@ -23,7 +23,6 @@ Add.addEventListener("click", async function()
         document.getElementById("Name").value,
         document.getElementById("Number").value,
     ]
-    console.log(Data);
         const picture  = document.getElementById("Picture").files[0];
         if(!picture)
         {
@@ -44,7 +43,6 @@ Add.addEventListener("click", async function()
         ListPicture.push(file);
         await SaveList(ListPicture);
     }
-    console.log(ListPicture);
     
 })
 
@@ -81,7 +79,8 @@ Send.addEventListener('click', async function()
 
     await SendArrayImageToDrive(ListPicture);
 
-    console.log(JSON.stringify(List))
+    console.log(List)
+    
     await sendToGoogleSheet(List)
 
     clearList(); 
