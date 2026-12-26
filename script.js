@@ -134,6 +134,7 @@ async function FreeCache() {
 
 async function clearList() {
     ListVec.length = 0;
+    ListVec = ["Name", "Number", "Price"];
     
     ListPicture.length = 0;
     await FreeCache();
