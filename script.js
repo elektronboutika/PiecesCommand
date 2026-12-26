@@ -76,7 +76,7 @@ Send.addEventListener('click', async function()
     }
 
     console.log(ListVec)
-    console log(ListPicture)
+    console.log(ListPicture)
     
     const folderId = await CreateFolderAndSend(UserData)
 
