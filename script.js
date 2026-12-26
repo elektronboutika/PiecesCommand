@@ -233,7 +233,7 @@ async function SendArrayImageToDrive(imagesArray) {
         });
 
         const data = await response.json();
-        const result.push(data.files[0]);
+        //const result.push(data.files[0]);
     }
 }
 
