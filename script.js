@@ -215,6 +215,7 @@ async function SendArrayImageToDrive(imagesArray) {
         const base64Data = await blobToBase64(file);
         
         const payload = {
+            action: 'image',
             images: [{
                 fileName : file.name,
                 mimeType : file.type,
@@ -237,13 +238,17 @@ async function SendArrayImageToDrive(imagesArray) {
 }
 
 async function sendToGoogleSheet(Array) { 
-
+    const payload =
+    {
+        action: 'sheet',
+        line: Array
+    }
     try{
         const response = await fetch(SHEET_SCRIPT_URL,
             {
                 method: 'POST',
                 headers: { 'Content-type': 'text/plain;charset=utf-8'},
-                body : JSON.stringify({ line : Array})
+                body : JSON.stringify(payload)
             }
         );
 
