@@ -75,8 +75,8 @@ Send.addEventListener('click', async function()
         contact :document.getElementById("UserContact").value,
     }
 
-    console.log(ListVec)
-    console.log(ListPicture)
+    //console.log(ListVec)
+    //console.log(ListPicture)
     
     const folderId = await CreateFolderAndSend(UserData)
 
@@ -238,6 +238,7 @@ async function SendArrayImageToDrive(imagesArray) {
         });
 
         const data = await response.json();
+        console.log(data);
         //const result.push(data.files[0]);
     }
 }
