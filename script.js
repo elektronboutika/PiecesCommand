@@ -221,7 +221,7 @@ async function SendArrayImageToDrive(imagesArray) {
         
         const payload = {
             action: 'image',
-            images: {
+            image: {
                 fileName : file.name,
                 mimeType : file.type,
                 base64 : base64Data
