@@ -6,7 +6,7 @@ let Last = document.getElementById("Last");
 
 let Send = document.getElementById("Send");
     
-var ListVec = [["Name", "Number", "Price"]];
+var ListVec = [["Name", "Number", "Price", "Total"]];
 var ListPicture = [];
 
 let ImgGroupPath = "Images";
@@ -85,7 +85,7 @@ Send.addEventListener('click', async function()
     await sendToGoogleSheet(ListVec)
 
     clearList(); 
-})
+}, {once: true})
 
 //DB
 function openDB()
