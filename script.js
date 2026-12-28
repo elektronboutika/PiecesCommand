@@ -47,7 +47,7 @@ Add.addEventListener("click", async function()
     
     document.getElementById("Name").value = ''; 
     document.getElementById("Number").value = 0;
-    document.getElementById("Picture").files[0] = 0;
+    document.getElementById("Picture").value = '';
 })
 
 //important
