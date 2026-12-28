@@ -85,6 +85,8 @@ Send.addEventListener('click', async function()
     await sendToGoogleSheet(ListVec)
 
     clearList(); 
+
+    window.location.replace('redirect.html');
 }, {once: true})
 
 //DB
