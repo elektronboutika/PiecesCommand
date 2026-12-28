@@ -14,7 +14,7 @@ let ImgGroupPath = "Images";
 const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbx79zGYaA61Z0xu-Gl-sqaogXj9vRDUK71GRVWQ8QHeh8zQgIwXOc3cZ4JtCvMdTOoE/exec"
 const SHEET_SCRIPT_URL = APPS_SCRIPT_URL;
 
-Add.addEventListener("click", async function()
+Add.addEventListener("click", async function(event)
 {
     event.preventDefault();
 
@@ -70,8 +70,10 @@ Last.addEventListener("click", async function ()
 
 
 //Envoi
-Send.addEventListener('click', async function()
+Send.addEventListener('click', async function(event)
 {
+    event.preventDefault();
+    
     const UserData =
     {
         name :document.getElementById("UserName").value,
@@ -90,7 +92,7 @@ Send.addEventListener('click', async function()
 
     clearList(); 
 
-    window.location.replace('redirect.html');
+    window.location.replace('./redirect.html');
 }, {once: true})
 
 //DB
