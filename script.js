@@ -43,7 +43,11 @@ Add.addEventListener("click", async function()
         ListPicture.push(file);
         await SaveList(ListPicture);
     }
+
     
+    document.getElementById("Name").value = ''; 
+    document.getElementById("Number").value = 0;
+    document.getElementById("Picture").files[0] = 0;
 })
 
 //important
